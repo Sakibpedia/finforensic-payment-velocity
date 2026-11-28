@@ -1,0 +1,39 @@
+{
+  "summary": "0 burst accounts",
+  "accounts": [
+    {
+      "account": "A",
+      "count": 2,
+      "total": 1550.0,
+      "burst": false
+    },
+    {
+      "account": "B",
+      "count": 2,
+      "total": 19600.0,
+      "burst": false
+    }
+  ],
+  "ml_risk": {
+    "summary": "4 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.6933
+      },
+      {
+        "index": 1,
+        "risk": 0.7947
+      },
+      {
+        "index": 2,
+        "risk": 0.7788
+      },
+      {
+        "index": 3,
+        "risk": 0.7788
+      }
+    ]
+  },
+  "run_id": 1
+}
